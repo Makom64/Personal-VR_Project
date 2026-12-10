@@ -427,7 +427,7 @@ MonoBehaviour:
   m_symmetricProjection: 0
   m_optimizeMultiviewRenderRegions: 0
   m_multiviewRenderRegionsOptimizationMode: 0
-  m_hasMigratedMultiviewRenderRegionSetting: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
   m_foveatedRenderingApi: 0
   m_useOpenXRPredictedTime: 0
 --- !u!114 &-3642556242426724054
@@ -534,7 +534,7 @@ MonoBehaviour:
   lateLatchingDebug: 0
   optimizeMultiviewRenderRegions: 0
   m_multiviewRenderRegionsOptimizationMode: 0
-  m_hasMigratedMultiviewRenderRegions: 0
+  m_hasMigratedMultiviewRenderRegions: 1
   spacewarpMotionVectorTextureFormat: 0
 --- !u!114 &-1057429310961843406
 MonoBehaviour:
@@ -720,25 +720,25 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -6415107702036919486}
-  - {fileID: 5044549155522230066}
   - {fileID: -4587340938638920175}
-  - {fileID: 4786574811880065184}
-  - {fileID: 3083501375590429582}
-  - {fileID: -7660911655571274976}
-  - {fileID: 5399328101277363331}
-  - {fileID: 7948541614911534312}
   - {fileID: -5347695638869735520}
+  - {fileID: 5399328101277363331}
+  - {fileID: -4090157741968202661}
   - {fileID: -6196969273268567728}
-  - {fileID: 2932897378311722455}
+  - {fileID: 1899021230990342456}
+  - {fileID: -7761713621213016098}
   - {fileID: 2113890294605050615}
   - {fileID: -269957665662753836}
-  - {fileID: 1899021230990342456}
-  - {fileID: -1057429310961843406}
-  - {fileID: -7761713621213016098}
-  - {fileID: -4090157741968202661}
   - {fileID: 879876465763729881}
+  - {fileID: 7948541614911534312}
+  - {fileID: -7660911655571274976}
+  - {fileID: 2932897378311722455}
+  - {fileID: 5044549155522230066}
+  - {fileID: 3083501375590429582}
+  - {fileID: 4786574811880065184}
+  - {fileID: -6415107702036919486}
   - {fileID: -6498850056836543717}
+  - {fileID: -1057429310961843406}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -751,7 +751,7 @@ MonoBehaviour:
   m_symmetricProjection: 0
   m_optimizeMultiviewRenderRegions: 0
   m_multiviewRenderRegionsOptimizationMode: 0
-  m_hasMigratedMultiviewRenderRegionSetting: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
   m_foveatedRenderingApi: 0
   m_useOpenXRPredictedTime: 0
 --- !u!114 &2932897378311722455
@@ -833,25 +833,25 @@ MonoBehaviour:
   m_Name: Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -4215324701251628303}
-  - {fileID: 7512368858658771183}
-  - {fileID: -7576152371810079420}
-  - {fileID: -2577555660155472420}
-  - {fileID: 1494758827725438159}
-  - {fileID: -6065554236843512559}
-  - {fileID: -9062239415956518507}
-  - {fileID: 3852312151708287074}
-  - {fileID: 8351768855374918948}
-  - {fileID: -6802154098091031853}
-  - {fileID: -3506000225020668658}
   - {fileID: -6629278470123847780}
-  - {fileID: -3642556242426724054}
-  - {fileID: 8824504896727138478}
-  - {fileID: 5112248647095435989}
-  - {fileID: 6259399604139187969}
-  - {fileID: -9054174769261307737}
-  - {fileID: 2533379362567431856}
   - {fileID: -6139807107817215311}
+  - {fileID: 1494758827725438159}
+  - {fileID: -3506000225020668658}
+  - {fileID: 8351768855374918948}
+  - {fileID: -9054174769261307737}
+  - {fileID: -3642556242426724054}
+  - {fileID: 5112248647095435989}
+  - {fileID: 8824504896727138478}
+  - {fileID: -2577555660155472420}
+  - {fileID: 2533379362567431856}
+  - {fileID: -6802154098091031853}
+  - {fileID: 3852312151708287074}
+  - {fileID: -7576152371810079420}
+  - {fileID: 7512368858658771183}
+  - {fileID: -9062239415956518507}
+  - {fileID: -6065554236843512559}
+  - {fileID: -4215324701251628303}
+  - {fileID: 6259399604139187969}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -864,7 +864,7 @@ MonoBehaviour:
   m_symmetricProjection: 0
   m_optimizeMultiviewRenderRegions: 0
   m_multiviewRenderRegionsOptimizationMode: 0
-  m_hasMigratedMultiviewRenderRegionSetting: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
   m_foveatedRenderingApi: 0
   m_useOpenXRPredictedTime: 0
 --- !u!114 &4786574811880065184
