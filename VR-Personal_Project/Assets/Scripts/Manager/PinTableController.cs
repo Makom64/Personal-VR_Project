@@ -18,6 +18,16 @@ public class PinTableController : SingletonBehaviour<PinTableController>
 
     public void RemovePin()
     {
+        
+    }
+
+    public void SetPin()
+    {
+        
+    }
+
+    public void ResetPin()
+    {
         for (int deck = 0; deck < _pinDecks.Count; deck++)
         {
             if (_pinSettingPreset.ContainsKey(_pinDecks[deck]))
@@ -27,10 +37,6 @@ public class PinTableController : SingletonBehaviour<PinTableController>
                 _pinSettingPreset[_pinDecks[deck]].SetActive(false);
             }
         }
-    }
-
-    public void SetPin()
-    {
         for (int deck = 0; deck < _pinDecks.Count; deck++)
         {
             if (_pinSettingPreset.ContainsKey(_pinDecks[deck]))
