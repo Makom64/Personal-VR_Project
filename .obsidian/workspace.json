@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VR-Personal_Project/Docs/WorkLogs/261214_작업일지.md",
+                "file": "VR-Personal_Project/Docs/WorkLogs/261215_작업일지.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "261214_작업일지"
+              "title": "261215_작업일지"
             }
           }
         ]
@@ -189,24 +189,25 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "dba82bffedf1876e",
+  "active": "120d76cb955e54f2",
   "lastOpenFiles": [
-    "VR-Personal_Project/Temp/UnityTempFile-a17ab574158d6134ba0379e2720dd025",
-    "VR-Personal_Project/Temp/UnityTempFile-a7a5460b15b998649b3cfe112eee9c78",
+    "VR-Personal_Project/Library/Search/propertyDatabase.db_04eb592d5e6d4e5a9def58780f13b51e_temp",
+    "VR-Personal_Project/Temp/ADB-Refresh722eb3077a1b10f4099654d5b099b376",
+    "VR-Personal_Project/Temp/ADB-Refresh603f6d24215d9044d90d4223b7bfe115",
+    "VR-Personal_Project/Temp/UnityTempFile-3327fbab4a8ce29479771aad6bbb9996",
     "VR-Personal_Project/Library/ProtocolInstance.json",
-    "VR-Personal_Project/Temp/UnityTempFile-a4fc75fcd856a5d41b4d2db0ff18c3b9",
-    "VR-Personal_Project/Library/Artifacts/7d/7d1c14069ffca1dfc3fc590d239649ac",
-    "VR-Personal_Project/Temp/UnityTempFile-02afe98d31e14fd4196bb0bc4c926cff",
-    "VR-Personal_Project/Temp/UnityTempFile-b4c36f565c105d6459bdf0417c32fbcd",
-    "VR-Personal_Project/Temp/UnityTempFile-d9b6384a5a4e4bf42b8af98637db4a3c",
-    "VR-Personal_Project/Library/Artifacts/a2/a26ca12edc748c70f354f51067cd875b",
-    "VR-Personal_Project/Temp/UnityTempFile-0b3e6e91dfd38884fbd09b4367ccfa81",
-    "VR-Personal_Project/Library/Artifacts/8c/8c37a038dd968beb8b4b90ee08a4444e",
+    "VR-Personal_Project/Temp/UnityTempFile-5ba44f7129524094d9e9cd2939d9080b",
+    "VR-Personal_Project/Temp/UnityTempFile-689b551918992514ebf771f7d9d6ee7b",
+    "VR-Personal_Project/Library/Bee/TundraBuildState.state",
+    "VR-Personal_Project/Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.ref.dll",
+    "VR-Personal_Project/Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.pdb",
+    "VR-Personal_Project/Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll",
+    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
+    "VR-Personal_Project/Docs/WorkLogs/261215_작업일지.md",
+    "VR-Personal_Project/Docs/WorkLogs/261214_작업일지.md",
     ".github/ISSUE_TEMPLATE/feature_request.md",
     ".github/PULL_REQUEST_TEMPLATE.md",
     "VR-Personal_Project/Assets/Imports/Kenney-Arcade/Textures/colormap.png",
-    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
-    "VR-Personal_Project/Docs/WorkLogs/261214_작업일지.md",
     "VR-Personal_Project/Assets/Imports/Kenney_Asset/Textures/colormap.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-M.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-Base.png",
