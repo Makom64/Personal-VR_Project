@@ -27,4 +27,17 @@ public class PinTableController : SingletonBehaviour<PinTableController>
             }
         }
     }
+
+    public void SetPin()
+    {
+        for (int deck = 0; deck < _pinDecks.Count; deck++)
+        {
+            if (!_pinSettingPreset.ContainsKey(_pinDecks[deck]))
+            {
+                _pinSettingPreset[_pinDecks[deck]].SetActive(true);
+                _pinSettingPreset[_pinDecks[deck]].transform.SetPositionAndRotation(
+                    _pinDecks[deck].position, Quaternion.identity);
+            }
+        }
+    }
 }
