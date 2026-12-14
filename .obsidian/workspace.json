@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": ".github/PULL_REQUEST_TEMPLATE.md",
+                "file": "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PULL_REQUEST_TEMPLATE"
+              "title": "WorkLog_Template 1"
             }
           }
         ]
@@ -189,19 +189,22 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "dba82bffedf1876e",
+  "active": "120d76cb955e54f2",
   "lastOpenFiles": [
-    "VR-Personal_Project/Library/Search/propertyAliases.db_ce506fee7b0b408eba451663bb8d9517_temp",
-    "VR-Personal_Project/Temp/UnityTempFile-28eef5cba63e32b4cb604a56e17c5261",
-    "VR-Personal_Project/Temp/ADB-Refresh16c56940dde356f4599e4b121b13e2f5",
-    "VR-Personal_Project/Temp/UnityTempFile-ecb14c880d3e3aa42a90a6eb12273604",
-    "VR-Personal_Project/Library/ProtocolInstance.json",
-    "VR-Personal_Project/Library/StateCache/PrefabStageHierarchy/de/de409b8a2c7de5fd90e391bf449a40c2.json",
-    "VR-Personal_Project/Library/StateCache/PrefabStageHierarchy/de",
-    "VR-Personal_Project/Temp/UnityTempFile-e59558486ba0ffe47a05f71c2d48f52c",
-    "VR-Personal_Project/Temp/UnityTempFile-b26d9c9d8eb61594c858639c0876c348",
-    "VR-Personal_Project/Library/StateCache/SceneView/0c/0c62baf2527a3d6dfbab3ebd0dcbba5c.json",
-    "VR-Personal_Project/Library/StateCache/SceneView/0c",
+    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponData.cs",
+    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponData.cs.meta",
+    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponController.cs.meta",
+    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponController.cs",
+    "VR-Personal_Project/Assets/Scripts/Weapons",
+    "VR-Personal_Project/Assets/Scripts/Weapons.meta",
+    "VR-Personal_Project/Assets/Scripts/Targets.meta",
+    "VR-Personal_Project/Assets/Scripts/Player/PlayerMovement.cs.meta",
+    "VR-Personal_Project/Assets/Scripts/Player/PlayerMovement.cs",
+    "VR-Personal_Project/Assets/Scripts/Player/PlayerInputs.inputactions.meta",
+    "VR-Personal_Project/Assets/Scripts/Player/PlayerInputs.inputactions",
+    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
+    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
     "VR-Personal_Project/Assets/Imports/Kenney_Asset/Textures/colormap.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-M.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-Base.png",
@@ -212,8 +215,6 @@
     "VR-Personal_Project/Assets/SimpleHands/Textures/W-Hand/W-AO.png",
     "VR-Personal_Project/Temp/Export Package/b8a7c826f66da334f81b451bd2079426/e0e3f7ebcaee74582bbefed2ff209097/preview.png",
     "VR-Personal_Project/Temp/Export Package/b8a7c826f66da334f81b451bd2079426/dbc44f6b99a984be3b652ea5127614d9/preview.png",
-    ".github/ISSUE_TEMPLATE/feature_request.md",
-    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
-    ".github/PULL_REQUEST_TEMPLATE.md"
+    ".github/ISSUE_TEMPLATE/feature_request.md"
   ]
 }
