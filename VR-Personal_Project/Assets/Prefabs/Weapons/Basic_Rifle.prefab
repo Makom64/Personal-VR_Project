@@ -59,5 +59,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f84e546a3ec06c249ab33b6f2cd05e8a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8754535040840855171}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f84e546a3ec06c249ab33b6f2cd05e8a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -4723408413125415533}
   m_SourcePrefab: {fileID: 100100000, guid: f84e546a3ec06c249ab33b6f2cd05e8a, type: 3}
+--- !u!1 &2150321375229235385 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f84e546a3ec06c249ab33b6f2cd05e8a, type: 3}
+  m_PrefabInstance: {fileID: 1231189364721774056}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8754535040840855171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2150321375229235385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19aeb8449db5a4a4689a9909024ee596, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  _fireCoolTime: 0.7
+  _damage: 10
+--- !u!114 &-4723408413125415533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2150321375229235385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e61a140d994dd4dab40ccd585e7018, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponController
