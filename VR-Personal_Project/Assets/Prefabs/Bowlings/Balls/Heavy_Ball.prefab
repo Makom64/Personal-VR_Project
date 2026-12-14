@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4869381807527388485}
   - component: {fileID: 9180272848659038555}
   - component: {fileID: 1880210121053488750}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Heavy_Ball
   m_TagString: Balls
   m_Icon: {fileID: 0}
