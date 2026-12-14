@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
+                "file": "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WorkLog_Template"
+              "title": "WorkLog_Template 1"
             }
           }
         ]
@@ -191,20 +191,21 @@
   },
   "active": "120d76cb955e54f2",
   "lastOpenFiles": [
-    "VR-Personal_Project/Logs/shadercompiler-UnityShaderCompiler.exe-2.log",
-    "VR-Personal_Project/Temp/UnityTempFile-874b9b1ef4f67f947a125ec4a07be493",
-    "VR-Personal_Project/Temp/UnityTempFile-5414a3280cd7ad14a8246189dd3acc44",
-    "VR-Personal_Project/Temp/UnityTempFile-47640fe833ef86b4f8c6f06501e0f786",
-    "VR-Personal_Project/Temp/ADB-Refresha3f4ae0dd273b5f4f9def1e849bde07d",
-    "VR-Personal_Project/Temp/UnityTempFile-a14d812ce141b644092bf06f1180de50",
-    "VR-Personal_Project/Temp/ADB-Refresh48727fc0211ca574d9c1ee2fae5c695d",
-    "VR-Personal_Project/Library/ProtocolInstance.json",
-    "VR-Personal_Project/Temp/UnityTempFile-b66ca160ef830b04e963992373d89577",
-    "VR-Personal_Project/Library/Bee/TundraBuildState.state",
-    "VR-Personal_Project/Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.ref.dll",
-    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
+    "VR-Personal_Project/Library/Artifacts/db/db96fa0b8facb2afb8eedc44206c03b8",
+    "VR-Personal_Project/Library/Artifacts/4e/4eb0946294ced47df5321033b4479f19",
+    "VR-Personal_Project/Library/Artifacts/66/66258c64ba280076689723ed08e49a19",
+    "VR-Personal_Project/Library/TempArtifacts/Extra/d0367ecef35f9a94daef50e7925dcc1e.b.index",
+    "VR-Personal_Project/Logs/shadercompiler-AssetImportWorker0-0.log",
+    "VR-Personal_Project/Logs/shadercompiler-AssetImportWorker1-0.log",
+    "VR-Personal_Project/Temp/FSTimeGet-a8d48ba2498c3484781654d4c0747a57",
+    "VR-Personal_Project/Temp/FSTimeGet-78d5fb0d266ce154b9e7cbf9f34e0f98",
+    "VR-Personal_Project/Library/LibraryInitializing",
+    "VR-Personal_Project/Logs/AssetImportWorker1.log",
+    "VR-Personal_Project/Logs/AssetImportWorker0.log",
     "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
+    ".github/ISSUE_TEMPLATE/feature_request.md",
     ".github/PULL_REQUEST_TEMPLATE.md",
+    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
     "VR-Personal_Project/Assets/Imports/Kenney_Asset/Textures/colormap.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-M.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-Base.png",
@@ -214,7 +215,6 @@
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/B-Hand/B-AO.png",
     "VR-Personal_Project/Assets/SimpleHands/Textures/W-Hand/W-AO.png",
     "VR-Personal_Project/Temp/Export Package/b8a7c826f66da334f81b451bd2079426/e0e3f7ebcaee74582bbefed2ff209097/preview.png",
-    "VR-Personal_Project/Temp/Export Package/b8a7c826f66da334f81b451bd2079426/dbc44f6b99a984be3b652ea5127614d9/preview.png",
-    ".github/ISSUE_TEMPLATE/feature_request.md"
+    "VR-Personal_Project/Temp/Export Package/b8a7c826f66da334f81b451bd2079426/dbc44f6b99a984be3b652ea5127614d9/preview.png"
   ]
 }
