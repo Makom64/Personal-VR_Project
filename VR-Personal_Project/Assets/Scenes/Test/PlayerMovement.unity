@@ -712,6 +712,7 @@ GameObject:
   - component: {fileID: 1996855744}
   - component: {fileID: 1996855746}
   - component: {fileID: 1996855745}
+  - component: {fileID: 1996855747}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -802,6 +803,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 116
   m_CollisionDetection: 0
+--- !u!114 &1996855747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996855742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95543003ed20f6440ae1d008522041f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  _moveInput: {fileID: 0}
 --- !u!1 &2046483897
 GameObject:
   m_ObjectHideFlags: 0
