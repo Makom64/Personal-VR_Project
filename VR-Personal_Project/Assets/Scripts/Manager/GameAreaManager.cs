@@ -14,9 +14,9 @@ public class GameAreaManager : SingletonBehaviour<GameAreaManager>
         InitPos();
     }
     
-    private void OnTriggerEnter(Collider col)
+    private void OnTriggerExit(Collider col)
     {
-        if (col.CompareTag("Balls"))
+        if (col.CompareTag("Balls") && col.transform.position.y < 0.0f)
         {
             col.transform.position = _ballSocket[col.gameObject].position;
         }
