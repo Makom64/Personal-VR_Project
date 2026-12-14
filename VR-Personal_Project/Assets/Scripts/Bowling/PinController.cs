@@ -21,6 +21,11 @@ public class PinController : MonoBehaviour
         _rigidbody.angularVelocity = Vector3.zero;
     }
 
+    public void KnockDown(bool knockDown)
+    {
+        gameObject.SetActive(false);
+    }
+
     private void CacheComponents()
     {
         _rigidbody = GetComponent<Rigidbody>();
