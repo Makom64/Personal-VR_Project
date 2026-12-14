@@ -2,15 +2,11 @@ using UnityEngine;
 
 public class BallReturner : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void OnTriggerEnter(Collider col)
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        if (col.gameObject.CompareTag("Balls"))
+        {
+            BowlingManager.Instance.ResetBallPosition(col.gameObject);
+        }
     }
 }
