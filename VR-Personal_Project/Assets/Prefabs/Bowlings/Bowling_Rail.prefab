@@ -921,7 +921,7 @@ GameObject:
   - component: {fileID: 518363675003795407}
   - component: {fileID: 8018046572986625179}
   m_Layer: 0
-  m_Name: Gutter_Return_Trigger
+  m_Name: '[Trigger] Gutter Rail'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1123,7 +1123,7 @@ GameObject:
   - component: {fileID: 8468966583686426033}
   - component: {fileID: 3116322398823562289}
   m_Layer: 0
-  m_Name: Gutter_Return_Trigger
+  m_Name: '[Trigger] Gutter Rail'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1370,7 +1370,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: faef71f315207c1498e11fa88385ac5a, type: 3}
       propertyPath: m_Name
-      value: Ball_Return_Trigger
+      value: '[Trigger] Ball Returner'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
