@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
+                "file": "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WorkLog_Template 1"
+              "title": "WorkLog_Template"
             }
           }
         ]
@@ -191,19 +191,19 @@
   },
   "active": "120d76cb955e54f2",
   "lastOpenFiles": [
-    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponData.cs",
-    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponData.cs.meta",
-    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponController.cs.meta",
-    "VR-Personal_Project/Assets/Scripts/Weapons/WeaponController.cs",
-    "VR-Personal_Project/Assets/Scripts/Weapons",
-    "VR-Personal_Project/Assets/Scripts/Weapons.meta",
-    "VR-Personal_Project/Assets/Scripts/Targets.meta",
-    "VR-Personal_Project/Assets/Scripts/Player/PlayerMovement.cs.meta",
-    "VR-Personal_Project/Assets/Scripts/Player/PlayerMovement.cs",
-    "VR-Personal_Project/Assets/Scripts/Player/PlayerInputs.inputactions.meta",
-    "VR-Personal_Project/Assets/Scripts/Player/PlayerInputs.inputactions",
-    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
+    "VR-Personal_Project/Library/Artifacts/46/46c8255efb894c27e91ef3a1603a59f6",
+    "VR-Personal_Project/Assets/Prefabs/Player",
+    "VR-Personal_Project/Temp/ADB-Refreshd6720d4e3f0ae1c4d9d3625e6ed5322d",
     "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template 1.md",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings/Pin_Table.prefab.meta",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings/Pin_Table.prefab",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings/Bowling_Pin.prefab.meta",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings/Bowling_Pin.prefab",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings/Bowling_Ball.prefab.meta",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings/Bowling_Ball.prefab",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings",
+    "VR-Personal_Project/Assets/Prefabs/Bowlings.meta",
+    "VR-Personal_Project/Docs/WorkLogs/WorkLog_Template.md",
     ".github/PULL_REQUEST_TEMPLATE.md",
     "VR-Personal_Project/Assets/Imports/Kenney_Asset/Textures/colormap.png",
     "VR-Personal_Project/Assets/Imports/SimpleHands/Textures/W-Hand/W-M.png",

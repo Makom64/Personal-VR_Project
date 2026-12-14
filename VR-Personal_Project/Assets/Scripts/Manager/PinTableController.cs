@@ -1,30 +1,51 @@
  using UnityEngine;
  using System.Collections.Generic;
 
-public class PinTableController : MonoBehaviour
+public class PinTableController : SingletonBehaviour<PinTableController>
 {
     [SerializeField] private GameObject _pinPrefab;
     [SerializeField] private List<Transform> _pinDecks;
 
-    private Dictionary<Transform, GameObject> _pinSettingPreset;
+    private Dictionary<Transform, GameObject> _pinSettingPreset = new();
 
-    private void FillPinDecks()
+    private void OnEnable()
+    {
+        foreach (Transform location in _pinDecks)
+        {
+            _pinSettingPreset.Add(location, Instantiate(_pinPrefab, location.position, Quaternion.identity));
+        }
+    }
+
+    public void RemovePin()
     {
         
     }
 
-    private void ResetPin()
+    public void SetPin()
     {
         
     }
 
-    private void SetSpare()
+    public void ResetPin()
     {
-        
-    }
-
-    private void CountScore()
-    {
-        
+        for (int deck = 0; deck < _pinDecks.Count; deck++)
+        {
+            if (_pinSettingPreset.ContainsKey(_pinDecks[deck]))
+            {
+                _pinSettingPreset[_pinDecks[deck]].transform.SetPositionAndRotation(
+                    _pinDecks[deck].position, Quaternion.identity);
+                _pinSettingPreset[_pinDecks[deck]].SetActive(false);
+            }
+        }
+        for (int deck = 0; deck < _pinDecks.Count; deck++)
+        {
+            if (_pinSettingPreset.ContainsKey(_pinDecks[deck]))
+            {
+                _pinSettingPreset[_pinDecks[deck]].transform.SetPositionAndRotation(
+                    _pinDecks[deck].position, Quaternion.identity);
+                _pinSettingPreset[_pinDecks[deck]].SetActive(true);
+                
+            }
+        }
     }
 }
