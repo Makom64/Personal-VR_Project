@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 8220598300085810451}
   - component: {fileID: 7960532990550268337}
   m_Layer: 0
-  m_Name: Bowling_Ball
+  m_Name: Light_Ball
   m_TagString: Balls
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
