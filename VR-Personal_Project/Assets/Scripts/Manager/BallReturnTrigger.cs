@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class GameAreaManager : SingletonBehaviour<GameAreaManager>
+public class BallReturnTrigger : MonoBehaviour
 {
     [SerializeField] private List<GameObject> _balls;
     [SerializeField] private List<Transform> _sockets;
