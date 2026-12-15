@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -11,7 +12,7 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
     private Dictionary<GameObject, Transform> _ballSocketDict = new();
     private Dictionary<Transform, GameObject> _pinSettingPreset = new();
 
-    
+    public ObservableProperty<int> Score = new (0);
 
     private void Awake()
     {
@@ -19,6 +20,19 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
     }
     
     private void OnEnable()
+    {
+        InitPins();
+        InitBalls();
+        Score.AddListener(RefreshScore);
+    }
+
+    private void OnDisable()
+    {
+        Score.RemoveAllListeners();
+    }
+
+
+    private void InitPins()
     {
         foreach (Transform location in _pinDecks)
         {
@@ -66,5 +80,10 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
                 
             }
         }
+    }
+
+    public void RefreshScore(int score)
+    {
+        Score.Value = score;
     }
 }
