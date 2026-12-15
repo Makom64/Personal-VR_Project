@@ -5,6 +5,6 @@ using UnityEngine.UI;
 [Serializable]
 public struct ScoreUI
 {
-    public TMPro.TextMeshProUGUI text;
+    public TMPro.TextMeshPro text;
     public int value;
 }

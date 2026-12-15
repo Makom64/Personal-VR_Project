@@ -11,6 +11,8 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
     private Dictionary<GameObject, Transform> _ballSocketDict = new();
     private Dictionary<Transform, GameObject> _pinSettingPreset = new();
 
+    
+
     private void Awake()
     {
         InitBalls();
