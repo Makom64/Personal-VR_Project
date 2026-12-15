@@ -38,7 +38,8 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
         GameObject temp;
         for (int a = 0; a < _pinDecks.Count; a++)
         {
-            temp = Instantiate(_pinPrefab, _pinDecks[a].position, Quaternion.identity);
+            temp = Instantiate(_pinPrefab, _pinDecks[a]);
+            // temp = Instantiate(_pinPrefab, _pinDecks[a].position, Quaternion.identity);
             _pinList.Add(temp);
             _pinSettingPreset.Add(temp, _pinDecks[a]);
         }
