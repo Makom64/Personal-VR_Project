@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 6181318027620496169}
   - component: {fileID: 7696001934958279578}
   - component: {fileID: 408109661992292084}
-  - component: {fileID: 5744795795029187536}
-  m_Layer: 6
+  - component: {fileID: 8876204706642617603}
+  m_Layer: 0
   m_Name: Middle_Ball
   m_TagString: Balls
   m_Icon: {fileID: 0}
@@ -141,7 +141,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &5744795795029187536
+--- !u!114 &8876204706642617603
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -154,7 +154,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable
   m_InteractionManager: {fileID: 0}
-  m_Colliders: []
+  m_Colliders:
+  - {fileID: 7696001934958279578}
   m_InteractionLayers:
     m_Bits: 1
   m_DistanceCalculationMode: 1

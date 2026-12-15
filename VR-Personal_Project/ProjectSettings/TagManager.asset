@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Balls
   - Pins
+  - Ground
   layers:
   - Default
   - TransparentFX
