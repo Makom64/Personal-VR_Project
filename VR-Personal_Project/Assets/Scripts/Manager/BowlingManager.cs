@@ -9,7 +9,7 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
     [SerializeField] private GameObject _pinPrefab;
     [SerializeField] private List<Transform> _pinDecks;
 
-    private List<GameObject> _pinList;
+    private List<GameObject> _pinList = new();
     private Dictionary<GameObject, Transform> _ballSocketDict = new();
     private Dictionary<GameObject, Transform> _pinSettingPreset = new();
 
@@ -38,8 +38,8 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
         GameObject temp;
         for (int a = 0; a < _pinDecks.Count; a++)
         {
-            temp = Instantiate(_pinPrefab, _pinDecks[a]);
-            // temp = Instantiate(_pinPrefab, _pinDecks[a].position, Quaternion.identity);
+            //temp = Instantiate(_pinPrefab, );
+            temp = Instantiate(_pinPrefab, _pinDecks[a].position, Quaternion.identity);
             _pinList.Add(temp);
             _pinSettingPreset.Add(temp, _pinDecks[a]);
         }
