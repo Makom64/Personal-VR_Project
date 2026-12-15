@@ -214,3 +214,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e00e3c52dc3bcb94b92b9d397e4b0416, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PinController
+  _knockDownAngle: 45
+  _deactiveTime: 3
+  _ballLayerMask:
+    serializedVersion: 2
+    m_Bits: 64

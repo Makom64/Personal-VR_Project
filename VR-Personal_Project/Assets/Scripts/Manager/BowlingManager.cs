@@ -9,8 +9,9 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
     [SerializeField] private GameObject _pinPrefab;
     [SerializeField] private List<Transform> _pinDecks;
 
+    private List<GameObject> _pinList;
     private Dictionary<GameObject, Transform> _ballSocketDict = new();
-    private Dictionary<Transform, GameObject> _pinSettingPreset = new();
+    private Dictionary<GameObject, Transform> _pinSettingPreset = new();
 
     public ObservableProperty<int> Score = new (0);
 
@@ -34,9 +35,12 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
 
     private void InitPins()
     {
-        foreach (Transform location in _pinDecks)
+        GameObject temp;
+        for (int a = 0; a < _pinDecks.Count; a++)
         {
-            _pinSettingPreset.Add(location, Instantiate(_pinPrefab, location.position, Quaternion.identity));
+            temp = Instantiate(_pinPrefab, _pinDecks[a].position, Quaternion.identity);
+            _pinList.Add(temp);
+            _pinSettingPreset.Add(temp, _pinDecks[a]);
         }
     }
 
@@ -59,26 +63,29 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
         ball.transform.position = _ballSocketDict[ball].position;
     }
     
-    public void ResetPin()
+    public void ResetPinDeck()
     {
-        for (int deck = 0; deck < _pinDecks.Count; deck++)
+        RemoveAllPins();
+        SetAllPins();
+    }
+
+    public void RemoveAllPins()
+    {
+        for (int a = 0; a < _pinDecks.Count; a++)
         {
-            if (_pinSettingPreset.ContainsKey(_pinDecks[deck]))
-            {
-                _pinSettingPreset[_pinDecks[deck]].transform.SetPositionAndRotation(
-                    _pinDecks[deck].position, Quaternion.identity);
-                _pinSettingPreset[_pinDecks[deck]].SetActive(false);
-            }
+            _pinList[a].transform.SetPositionAndRotation(
+                _pinSettingPreset[_pinList[a]].position, Quaternion.identity);
+            _pinList[a].SetActive(false);
         }
-        for (int deck = 0; deck < _pinDecks.Count; deck++)
+    }
+
+    public void SetAllPins()
+    {
+        for (int a = 0; a < _pinDecks.Count; a++)
         {
-            if (_pinSettingPreset.ContainsKey(_pinDecks[deck]))
-            {
-                _pinSettingPreset[_pinDecks[deck]].transform.SetPositionAndRotation(
-                    _pinDecks[deck].position, Quaternion.identity);
-                _pinSettingPreset[_pinDecks[deck]].SetActive(true);
-                
-            }
+            _pinList[a].transform.SetPositionAndRotation(
+                _pinSettingPreset[_pinList[a]].position, Quaternion.identity);
+            _pinList[a].SetActive(true);
         }
     }
 
