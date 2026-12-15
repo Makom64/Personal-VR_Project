@@ -40,8 +40,8 @@ public class PinController : MonoBehaviour
         // 현재 각도가 넘어짐 판정 각도를 만족하는 경우
         if (_elapsedTime >= _deactiveTime && _isKnockDowned)
         {
-            _isBumped = false;
             KnockDown(true);
+            _isBumped = false;
         }
         // 아니라면 운동량을 초기화하고 처음 위치로 되돌림
         else if (_elapsedTime >= _deactiveTime && !_isKnockDowned)
@@ -85,7 +85,6 @@ public class PinController : MonoBehaviour
     }
 
     // 초기 위치로 되돌리고
-    // 넘어짐 판정 코루틴을 멈춘다.
     public void ResetPosition(Transform pos)
     {
         transform.position = pos.position;

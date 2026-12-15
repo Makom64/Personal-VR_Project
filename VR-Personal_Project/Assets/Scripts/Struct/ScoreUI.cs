@@ -1,10 +1,9 @@
 using System;
-using UnityEngine;
-using UnityEngine.UI;
+using TMPro;
 
 [Serializable]
 public struct ScoreUI
 {
-    public TMPro.TextMeshPro text;
+    public TextMeshProUGUI text;
     public int value;
 }

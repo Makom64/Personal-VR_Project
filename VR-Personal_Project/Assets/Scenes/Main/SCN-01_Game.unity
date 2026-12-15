@@ -262,7 +262,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4858480671836592072, guid: 4728f2af0ee2bed43929bc8989cc821b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1825348609}
   m_SourcePrefab: {fileID: 100100000, guid: 4728f2af0ee2bed43929bc8989cc821b, type: 3}
 --- !u!1001 &1227391561
 PrefabInstance:
@@ -561,6 +564,35 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &1825348604 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4858480671836592072, guid: 4728f2af0ee2bed43929bc8989cc821b, type: 3}
+  m_PrefabInstance: {fileID: 1059850553}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1825348609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1825348604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1193387ac7a703840861a421205c69d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreBoard
+  _scoreText: {fileID: 2126962244}
+--- !u!114 &2126962244 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7347095139445731237, guid: 4728f2af0ee2bed43929bc8989cc821b, type: 3}
+  m_PrefabInstance: {fileID: 1059850553}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
