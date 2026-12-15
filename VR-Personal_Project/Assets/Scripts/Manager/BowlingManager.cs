@@ -23,7 +23,7 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
     {
         InitPins();
         InitBalls();
-        Score.AddListener(RefreshScore);
+        Score.AddListener(AddScore);
     }
 
     private void OnDisable()
@@ -82,8 +82,18 @@ public class BowlingManager : SingletonBehaviour<BowlingManager>
         }
     }
 
-    public void RefreshScore(int score)
+    public void AddScore(int score)
     {
-        Score.Value = score;
+        Score.Value += score;
+    }
+
+    public void RemoveScore(int score)
+    {
+        Score.Value -= score;
+    }
+
+    public void ResetScore()
+    {
+        Score.Value = 0;
     }
 }
