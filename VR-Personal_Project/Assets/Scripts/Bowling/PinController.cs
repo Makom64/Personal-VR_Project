@@ -81,7 +81,6 @@ public class PinController : MonoBehaviour
     {
         _elapsedTime = 0.0f;
         gameObject.SetActive(false);
-        BowlingManager.Instance.AddScore(10);
     }
 
     // 초기 위치로 되돌리고
